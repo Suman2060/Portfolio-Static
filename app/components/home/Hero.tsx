@@ -121,7 +121,7 @@ export default function Hero({ github }: { github: GitHubState }) {
             </div>
             <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono text-faint">
               <span><strong className="text-emerald-400">●</strong> Open to full-time roles</span>
-              <span><strong className="text-brand">↗</strong> Remote / global</span>
+              <span><strong className="text-brand">↗</strong> On-Site</span>
               <span><strong className="text-purple">24h</strong> Typical reply</span>
             </div>
           </div>

@@ -11,9 +11,8 @@ export default function Marquee({ skills }: { skills: Skill[] }) {
     { id: 4, name: 'PostgreSQL' },
     { id: 5, name: 'Prisma' },
     { id: 6, name: 'Next.js' },
-    { id: 7, name: 'Docker' },
-    { id: 8, name: 'REST APIs' },
-    { id: 9, name: 'Tailwind CSS' },
+    { id: 7, name: 'REST APIs' },
+    { id: 8, name: 'Tailwind CSS' },
   ] as Skill[];
 
   return (
