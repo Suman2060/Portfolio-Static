@@ -32,7 +32,7 @@ export default function Header() {
   const githubUsername =
     extractGithubUsername(site.socials.github) || DEFAULT_GITHUB_USERNAME;
   const githubUrl = githubProfileUrl(githubUsername);
-  const resumeUrl = site.socials.resumeUrl || "/cv/Suman_Resume.pdf?v=2";
+  const resumeUrl = site.socials.resumeUrl || "/cv/Suman_Resume.pdf?v=3";
 
   useEffect(() => {
     if (!mobileMenuOpen) return;

@@ -31,6 +31,7 @@ const STATIC_EXPERIENCE: Experience[] = [
     title: 'Full Stack Developer Intern',
     organization: 'Asteroid Studio, Jwagal',
     startDate: '2026-05-01',
+    endDate: '2026-12-01',
     description:
       'Developing RESTful APIs using Node.js, Express.js, PostgreSQL, Prisma, and Knex.js with a structured Routes–Controller–Service architecture. Contributed to an Expense Management System built with React, TypeScript, Node.js, and PostgreSQL, implementing search, filtering, pagination, and role-based expense workflows. Built React interfaces using React Router, Tailwind CSS, TanStack Query, Axios, Zustand, React Hook Form, and Zod.',
   },
@@ -38,7 +39,8 @@ const STATIC_EXPERIENCE: Experience[] = [
     id: 2,
     title: 'Frontend Developer',
     organization: 'I-Click Pvt Ltd, Kathmandu',
-    startDate: '2026-01-01',
+    startDate: '2025-12-01',
+    endDate: '2026-03-01',
     description:
       'Building responsive user interfaces with React functional components, hooks (useState, useEffect, useContext, useRef), state management, and React Router. Fetching REST APIs with proper error handling and implementing client-side form validation. Styling with CSS3, Flexbox, Grid, and Tailwind CSS, with code splitting and lazy loading for performance. Using Git and pull requests for team collaboration.',
   },
@@ -60,7 +62,7 @@ const STATIC_SITE: SiteSettings = {
     github: 'https://github.com/Suman2060',
     linkedin: 'https://linkedin.com',
     twitter: '',
-    resumeUrl: '/cv/Suman_Resume.pdf?v=2',
+    resumeUrl: '/cv/Suman_Resume.pdf?v=3',
   },
   footer: {
     tagline: 'Available for full-time full-stack engineering roles.',
